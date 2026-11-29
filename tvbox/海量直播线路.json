@@ -128,7 +128,7 @@
     },
     {
       "name": "🍿咪咕TV直播",
-      "url": "https://eastscreen.tv/iptvlist.php?token=N1pcBwAGHwkCAx8OTFhABgEFAA",
+      "url": "http://8.137.121.66:20241",
       "ua": "",
       "source": "裤佬线路"
     },
@@ -1205,6 +1205,12 @@
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt",
       "ua": "okHttp/Mod-1.1.0",
       "source": "星微Vip线"
+    },
+    {
+      "name": "夜空11线",
+      "url": "https://pan.vron.cn/down.php/aa846bceb7a1b4adb0385b1f61b192e8.txt",
+      "ua": "",
+      "source": "哈吉米"
     },
     {
       "name": "线路3",
