@@ -1207,21 +1207,9 @@
       "source": "星微Vip线"
     },
     {
-      "name": "夜空11线",
-      "url": "https://pan.vron.cn/down.php/aa846bceb7a1b4adb0385b1f61b192e8.txt",
-      "ua": "",
-      "source": "哈吉米"
-    },
-    {
       "name": "线路3",
       "url": "http://iptv.ruyitv.cc/m3u/tv.txt",
       "ua": "okhttp/3.15,AptvPlayer/1.4.1,Mozilla/5.0",
-      "source": "星微Vip"
-    },
-    {
-      "name": "线路5",
-      "url": "http://iptv.4666888.xyz/FYTV.m3u",
-      "ua": "okhttp/3",
       "source": "星微Vip"
     },
     {
@@ -1234,6 +1222,12 @@
       "name": "Gather「果」",
       "url": "https://tv.tmxk.kdns.fr/yplrnuc7",
       "ua": "okhttp/3.8.1",
+      "source": "海量直播聚合接口"
+    },
+    {
+      "name": "线路⑤",
+      "url": "http://iptv.4666888.xyz/FYTV.m3u",
+      "ua": "",
       "source": "海量直播聚合接口"
     },
     {
